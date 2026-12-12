@@ -1,25 +1,17 @@
-# Степан Топорков | Stepan Toporkov
+# Stepan Toporkov
 
-[Русский](#русский) · [English](#english)
+AI/ML · Automation · Cybersecurity
 
-## Русский
+## Projects
 
-Студент РТУ МИРЭА, направление информационной безопасности. Стажёр второй линии технической поддержки Astra Linux. Интересуюсь прикладным ИИ, автоматизацией и безопасностью ПО.
-
-| Проект | Описание |
+| Project | Stack |
 |---|---|
-| [Service Desk ML](https://github.com/smtshka/service-desk-ml) | Подготовка данных, прогнозирование нагрузки и риска нарушения SLA |
-| [Shiny IDS](https://github.com/smtshka/shiny-ids) | Командный проект IDS/IPS на Rust; презентация архитектуры |
-| [Network Security Labs](https://github.com/smtshka/network-security-labs) | Репозиторий для учебных материалов по сетям и Linux |
+| [Service Desk ML](https://github.com/smtshka/service-desk-ml) | Python, pandas, scikit-learn |
+| [Shiny IDS](https://github.com/smtshka/shiny-ids) | Rust, IDS/IPS |
+| [Network Security Labs](https://github.com/smtshka/network-security-labs) | Linux, TCP/IP |
 
-**Технологии:** Python, pandas, NumPy, scikit-learn, Linux, Git, TCP/IP, SQL, C++.
+## Interests / Интересы
 
-## English
+AI agents, MCP, machine learning and software security.
 
-Information security student at RTU MIREA and second-line technical support intern at Astra Linux. Interested in applied AI, automation and software security.
-
-- **Service Desk ML:** data preparation, workload regression and SLA risk classification.
-- **Shiny IDS:** team IDS/IPS prototype case study.
-- **Network Security Labs:** repository for networking and Linux coursework.
-
-Open to AI, automation and information security internships.
+ИИ-агенты, MCP, машинное обучение и безопасность ПО.
