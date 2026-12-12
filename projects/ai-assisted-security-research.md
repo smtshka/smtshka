@@ -19,3 +19,14 @@ Key lessons: provide relevant context, validate generated code, distinguish hypo
 Основные выводы: управление контекстом, проверка ответов модели, итеративная отладка и защита чувствительных данных.
 
 Original conversation logs, credentials, target details and exploitation code are not published.
+
+## Code sample / Пример кода
+
+[Diagnostics.java](java-diagnostics/Diagnostics.java) — standalone adaptation of the original class-origin diagnostic utility, without training-environment dependencies. / Адаптация исходной утилиты диагностики загрузки классов без зависимостей учебного стенда.
+
+```bash
+javac Diagnostics.java
+java Diagnostics java.lang.String Diagnostics
+```
+
+Run from the sample directory. Compilation has not been verified in this update.
