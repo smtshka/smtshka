@@ -1,44 +1,25 @@
-# �ਢ��, � �⥯�� ����મ� ??
+# Степан Топорков | Stepan Toporkov
 
-��㤥�� ���ࠢ����� ���ଠ樮���� ������᭮�� � ��� �����. ���������� �� ��몥 **AI/ML, ��⮬�⨧�樨 � ����ࡥ����᭮��**: �� �����⮢�� ������ � ������᪮�� ML �� �⥢�� ������਩ � ���⨯�஢���� �����㬥�⮢ � ������� LLM.
+[Русский](#русский) · [English](#english)
 
-## ���࠭�� �஥���
+## Русский
 
-### [Service Desk ML](https://github.com/smtshka/service-desk-ml)
+Студент РТУ МИРЭА, направление информационной безопасности. Стажёр второй линии технической поддержки Astra Linux. Интересуюсь прикладным ИИ, автоматизацией и безопасностью ПО.
 
-End-to-end ������ ᨭ���᪨� ������ �孨�᪮� �����প�:
+| Проект | Описание |
+|---|---|
+| [Service Desk ML](https://github.com/smtshka/service-desk-ml) | Подготовка данных, прогнозирование нагрузки и риска нарушения SLA |
+| [Shiny IDS](https://github.com/smtshka/shiny-ids) | Командный проект IDS/IPS на Rust; презентация архитектуры |
+| [Network Security Labs](https://github.com/smtshka/network-security-labs) | Репозиторий для учебных материалов по сетям и Linux |
 
-- EDA, ���⪠ � feature engineering;
-- sklearn Pipeline � ColumnTransformer;
-- ॣ���� ��㤮����� � �����䨪��� �᪠ ����襭�� SLA;
-- cross-validation, ������ ��ண� � ������ �訡��;
-- ROC-AUC 0,815 � R? 0,850 �� ��࠭񭭮� ��⮢�� ࠧ������.
+**Технологии:** Python, pandas, NumPy, scikit-learn, Linux, Git, TCP/IP, SQL, C++.
 
-### [Shiny IDS](https://github.com/smtshka/shiny-ids)
+## English
 
-Case study ���⨯� IDS/IPS �� Rust � ⨯���஢���� �몮� �ࠢ�� � �⨫� Wireshark: TCP reassembly, HTTP/DNS/TLS/SSH, ᨣ������ � ��������᪨� �஢�ન, IPS �१ nftables. �஥�� �믮���� � ᮠ����⢥; �� ࠧࠡ�⪥ � �����⮢�� ���ਠ��� �ᯮ�짮����� LLM.
+Information security student at RTU MIREA and second-line technical support intern at Astra Linux. Interested in applied AI, automation and software security.
 
-### [Network Security Labs](https://github.com/smtshka/network-security-labs)
+- **Service Desk ML:** data preparation, workload regression and SLA risk classification.
+- **Shiny IDS:** team IDS/IPS prototype case study.
+- **Network Security Labs:** repository for networking and Linux coursework.
 
-�ࠪ��᪨� �������� ࠡ��� � ����⪨ �� Linux, ��� � �⥢�� ������᭮��.
-
-## ��孮�����
-
-`Python` � `pandas` � `NumPy` � `scikit-learn` � `matplotlib` � `seaborn`  
-`Linux` � `Git` � `TCP/IP` � `iptables/nftables` � `SQL` � `C++`
-
-## �� ��� ����᭮
-
-- ��⮬�⨧��� ࠡ��� ����ᮢ � ������� LLM � AI-����⮢;
-- �ਪ������ ML � ����⭮� �業��� ����⢠ � �訡��;
-- AI � ����ࡥ����᭮��;
-- �����������, �� � ����񭭮� ��.
-
-## ����
-
-- �⠦�஢�� � �孨�᪮� �����প� ��ன ����� Astra Linux;
-- �ਧ��� ���� �� CTF � ��������� �ॢ�������� �� ����ࡥ����᭮��;
-- �祡�� �஥��� �� ������� ������, ����񭭮�� ��, Linux � ���.
-
-����� ����� � �⠦�஢��� � �஥�⠬ �� ��몥 AI, ��⮬�⨧�樨 � ���ଠ樮���� ������᭮��.
-
+Open to AI, automation and information security internships.
