@@ -14,3 +14,7 @@ AI/ML · Automation · Cybersecurity
 AI agents, MCP, machine learning and software security.
 
 ИИ-агенты, MCP, машинное обучение и безопасность ПО.
+
+## AI Research
+
+[AI-Assisted Security Research](projects/ai-assisted-security-research.md) — LLM-assisted Java analysis and iterative debugging / Анализ Java и отладка с помощью LLM.
