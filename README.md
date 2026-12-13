@@ -1,6 +1,6 @@
 # Степан Топорков | Stepan Toporkov
 
-Учусь на направлении «Информационная безопасность» в РТУ МИРЭА, стажируюсь во второй линии технической поддержки Astra Linux. Интересуюсь прикладным AI, автоматизацией и разработкой внутренних инструментов.
+Учусь на направлении «Информационная безопасность» в РТУ МИРЭА. Интересуюсь прикладным AI, автоматизацией и разработкой внутренних инструментов.
 
 ## Проекты
 
@@ -19,7 +19,7 @@ Python, JavaScript, Node.js, REST API, Git, pandas, NumPy, scikit-learn, Linux, 
 
 ## English
 
-Information Security student at RTU MIREA and second-line technical support intern at Astra Linux. Interested in applied AI, workflow automation and internal tools.
+Information Security student at RTU MIREA. Interested in applied AI, workflow automation and internal tools.
 
 Featured projects: [Helio](https://github.com/smtshka/ai-service-desk-assistant) (service desk copilot), [Product Feedback Assistant](https://github.com/smtshka/ai-service-desk-assistant/tree/main/integrations/product-feedback) (Python/MCP demo), [Service Desk ML](https://github.com/smtshka/service-desk-ml) (synthetic-data experiments), [Shiny IDS](https://github.com/smtshka/shiny-ids) (Rust case study, source not public).
 
