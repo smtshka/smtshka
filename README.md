@@ -1,55 +1,36 @@
-# Привет, я Степан Топорков 👋
+# Степан Топорков | Stepan Toporkov
 
-Студент направления информационной безопасности в РТУ МИРЭА. Развиваюсь на стыке **AI/ML, автоматизации и кибербезопасности**: от подготовки данных и классического ML до сетевых лабораторий и прототипирования инструментов с помощью LLM.
+Студент информационной безопасности в РТУ МИРЭА. Интересуюсь прикладным AI, автоматизацией рабочих процессов и разработкой инструментов для сотрудников. Стажируюсь в технической поддержке второй линии Astra Linux.
 
 ## Избранные проекты
 
-### [Helio — AI Service Desk Assistant](https://github.com/smtshka/ai-service-desk-assistant)
+| Проект | Что можно посмотреть |
+|---|---|
+| [Helio — AI Service Desk Assistant](https://github.com/smtshka/ai-service-desk-assistant) | Локальный MVP: триаж заявок, REST API, интерфейс, поиск по базе знаний, необязательный OpenAI Responses API, проверка человеком. [Продуктовый кейс](https://github.com/smtshka/ai-service-desk-assistant/blob/main/docs/product-case.md) · [CI](https://github.com/smtshka/ai-service-desk-assistant/actions/workflows/ci.yml) |
+| [Service Desk ML](https://github.com/smtshka/service-desk-ml) | Python, предобработка, sklearn Pipeline, регрессия трудозатрат и классификация риска SLA. Синтетические данные; заявленные ROC-AUC 0,815 и R² 0,850. [Model Card](https://github.com/smtshka/service-desk-ml/blob/main/MODEL_CARD.md) |
+| [Shiny IDS](https://github.com/smtshka/shiny-ids) | Учебный case study IDS/IPS на Rust с использованием LLM-инструментов. Архитектура и презентация; исходный код публично не размещён. |
 
-Рабочий AI-copilot для первой линии технической поддержки: безопасный приём заявки, redaction чувствительных данных, категория, приоритет P1–P4, SLA, маршрутизация, retrieval по базе знаний и черновик ответа. Критические и неопределённые решения остаются за специалистом. Проект включает адаптивный интерфейс, REST API и 5 автоматических тестов.
+## Технологии и подход
 
-`Node.js` · `REST API` · `RAG` · `LLM` · `Human-in-the-loop` · `Secure AI`
+- **AI / автоматизация:** LLM API, подготовка контекста и промптов, локальный retrieval, человек в контуре принятия решений.
+- **Разработка:** JavaScript, Node.js, REST API, Python, Git, автоматические тесты.
+- **ML:** pandas, NumPy, scikit-learn, оценка качества и анализ ошибок.
+- **Инфраструктура:** Linux, сети, SQL, основы информационной безопасности.
 
-### [Service Desk ML](https://github.com/smtshka/service-desk-ml)
+Использую AI-инструменты при разработке и оформлении проектов. Различаю реализованные функции, экспериментальные результаты и планы развития. Коммерческий эффект и результаты реального пользовательского тестирования не заявляю без измерений.
 
-End-to-end анализ синтетических данных технической поддержки:
+## Опыт и интересы
 
-- EDA, очистка и feature engineering;
-- sklearn Pipeline и ColumnTransformer;
-- регрессия трудозатрат и классификация риска нарушения SLA;
-- cross-validation, подбор порога и анализ ошибок;
-- ROC-AUC 0,815 и R² 0,850 на сохранённом тестовом разбиении.
-
-### [Shiny IDS](https://github.com/smtshka/shiny-ids)
-
-Case study прототипа IDS/IPS на Rust с типизированным языком правил в стиле Wireshark: TCP reassembly, HTTP/DNS/TLS/SSH, сигнатуры и поведенческие проверки, IPS через nftables. Проект выполнен в соавторстве; при разработке и подготовке материалов использовался LLM.
-
-### [Network Security Labs](https://github.com/smtshka/network-security-labs)
-
-Практические лабораторные работы и заметки по Linux, сетям и сетевой безопасности.
-
-## Технологии
-
-`Python` · `pandas` · `NumPy` · `scikit-learn` · `matplotlib` · `seaborn`  
-`Linux` · `Git` · `TCP/IP` · `iptables/nftables` · `SQL` · `C++`
-
-## Что мне интересно
-
-- автоматизация рабочих процессов с помощью LLM и AI-агентов;
-- прикладной ML с понятной оценкой качества и ошибок;
-- AI в кибербезопасности;
-- инфраструктура, сети и защищённое ПО.
-
-## Опыт
-
-- стажировка в технической поддержке второй линии Astra Linux;
-- призовые места на CTF и командных соревнованиях по кибербезопасности;
-- учебные проекты по анализу данных, защищённому ПО, Linux и сетям.
-
-Сейчас открыт к стажировкам и проектам на стыке AI, автоматизации и информационной безопасности.
+- Стажировка в технической поддержке второй линии Astra Linux.
+- Участие и призовые места на CTF и командных соревнованиях.
+- Прикладные AI-инструменты, автоматизация, продуктовые прототипы и защищённое ПО.
 
 ---
 
 ## English
 
-Information Security student at RTU MIREA focused on **AI/ML, workflow automation, and cybersecurity**. My featured project, [Helio](https://github.com/smtshka/ai-service-desk-assistant), is a working human-in-the-loop AI copilot for IT support with sensitive-data redaction, SLA-aware triage, knowledge retrieval, a REST API, and automated tests.
+Information Security student at RTU MIREA and second-line technical support intern. Interested in applied AI, workflow automation and internal tools.
+
+Featured projects: [Helio](https://github.com/smtshka/ai-service-desk-assistant), a local service desk copilot with an optional LLM API, REST API, web UI and automated tests; [Service Desk ML](https://github.com/smtshka/service-desk-ml), an educational ML project using synthetic data; and [Shiny IDS](https://github.com/smtshka/shiny-ids), an LLM-assisted security prototype case study (source not public).
+
+AI-assisted development, reproducible evaluation, human review and transparent limitations are priorities.
