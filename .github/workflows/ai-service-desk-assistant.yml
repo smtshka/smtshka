@@ -1,0 +1,27 @@
+name: Helio tests
+
+on:
+  push:
+    paths:
+      - "projects/ai-service-desk-assistant/**"
+      - ".github/workflows/ai-service-desk-assistant.yml"
+  pull_request:
+    paths:
+      - "projects/ai-service-desk-assistant/**"
+      - ".github/workflows/ai-service-desk-assistant.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: projects/ai-service-desk-assistant
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm test
