@@ -7,7 +7,7 @@
 | Проект | Что можно посмотреть |
 |---|---|
 | [Helio — AI Service Desk Assistant](https://github.com/smtshka/ai-service-desk-assistant) | Локальный MVP: триаж заявок, REST API, интерфейс, поиск по базе знаний, необязательный OpenAI Responses API, проверка человеком. [Продуктовый кейс](https://github.com/smtshka/ai-service-desk-assistant/blob/main/docs/product-case.md) · [CI](https://github.com/smtshka/ai-service-desk-assistant/actions/workflows/ci.yml) |
-| [Service Desk ML](https://github.com/smtshka/service-desk-ml) | Python, предобработка, sklearn Pipeline, регрессия трудозатрат и классификация риска SLA. Синтетические данные; заявленные ROC-AUC 0,815 и R² 0,850. [Model Card](https://github.com/smtshka/service-desk-ml/blob/main/MODEL_CARD.md) |
+| [Service Desk ML](https://github.com/smtshka/service-desk-ml) | Python, предобработка, sklearn Pipeline, регрессия трудозатрат и классификация риска SLA. Синтетические данные; новый воспроизводимый baseline (AI-assisted): ROC-AUC 0,789 и R² 0,887. Архивные результаты отделены. [Запуск](https://github.com/smtshka/service-desk-ml/blob/main/reproduce.py) · [Model Card](https://github.com/smtshka/service-desk-ml/blob/main/MODEL_CARD.md) |
 | [Shiny IDS](https://github.com/smtshka/shiny-ids) | Учебный case study IDS/IPS на Rust с использованием LLM-инструментов. Архитектура и презентация; исходный код публично не размещён. |
 
 ## Технологии и подход
