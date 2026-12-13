@@ -4,7 +4,7 @@
 
 ## Избранные проекты
 
-### [Helio — AI Service Desk Assistant](projects/ai-service-desk-assistant/)
+### [Helio — AI Service Desk Assistant](https://github.com/smtshka/ai-service-desk-assistant)
 
 Рабочий AI-copilot для первой линии технической поддержки: безопасный приём заявки, redaction чувствительных данных, категория, приоритет P1–P4, SLA, маршрутизация, retrieval по базе знаний и черновик ответа. Критические и неопределённые решения остаются за специалистом. Проект включает адаптивный интерфейс, REST API и 5 автоматических тестов.
 
@@ -52,4 +52,4 @@ Case study прототипа IDS/IPS на Rust с типизированным 
 
 ## English
 
-Information Security student at RTU MIREA focused on **AI/ML, workflow automation, and cybersecurity**. My featured project, [Helio](projects/ai-service-desk-assistant/), is a working human-in-the-loop AI copilot for IT support with sensitive-data redaction, SLA-aware triage, knowledge retrieval, a REST API, and automated tests.
+Information Security student at RTU MIREA focused on **AI/ML, workflow automation, and cybersecurity**. My featured project, [Helio](https://github.com/smtshka/ai-service-desk-assistant), is a working human-in-the-loop AI copilot for IT support with sensitive-data redaction, SLA-aware triage, knowledge retrieval, a REST API, and automated tests.
