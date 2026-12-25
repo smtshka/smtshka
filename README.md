@@ -42,7 +42,7 @@ Hackathon IDS/IPS prototype in Rust with a typed rule language. The public repos
 
 ## Experience & achievements
 
-- L2 technical support internship at Astra Group: technical case analysis, data classification and validation, Linux and networking.
+- L2 technical support internship: technical case analysis, data classification and validation, Linux and networking.
 - Information Security studies at RTU MIREA, enrolled in 2025.
 - Prize-winning participation in CTFs and hackathons.
 
