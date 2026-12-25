@@ -4,12 +4,12 @@
 
 English | [Русский](README.ru.md)
 
-I'm a second-year Information Security specialist-degree student at MIREA – Russian Technological University (RTU MIREA). I build AI-powered applications, explore automation and developer tooling, and have hands-on experience in L2 technical support at Astra Group.
+I'm a second-year Information Security specialist-degree student at MIREA – Russian Technological University (RTU MIREA). I build AI-powered applications, explore automation and developer tooling, and have hands-on experience in L2 technical support.
 
 ## Featured projects
 
 ### [Product Insight AI](https://github.com/smtshka/product-insight-ai) — LLM-powered feedback analysis
-A full-stack application developed as a take-home assessment for MTS Bank. It groups feedback into multiple issue categories, links findings to original quotes, and lets a designer review and correct the results.
+A full-stack application developed as a technical take-home assessment. It groups feedback into multiple issue categories, links findings to original quotes, and lets a designer review and correct the results.
 
 - **Stack:** Python, FastAPI, Pydantic, PostgreSQL, React, TypeScript, Docker Compose.
 - **Engineering:** structured LLM output validation, error handling, human review, automated testing and documented AI-agent regressions.
